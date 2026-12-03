@@ -1,0 +1,3 @@
+# Kurulum, burada yazılan ve gerçekten var olan exe dosyalarını Assigned Access izin listesine ekler.
+# Yorum satırları ve bulunamayan yollar kurulumu başlatmadan durdurur.
+# Komut İstemi, PowerShell, kayıt defteri, Denetim Masası ve yükleyici eklemeyin.

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssignedAccessConfiguration xmlns="http://schemas.microsoft.com/AssignedAccess/2022/config" xmlns:rs5="http://schemas.microsoft.com/AssignedAccess/201810/config" xmlns:v5="http://schemas.microsoft.com/AssignedAccess/2022/config">
+  <Profiles>
+    <Profile Id="{B7E2D914-5C38-4A61-9F0D-2E8A4C6B1D73}" Name="Shared PC Kiosk">
+      <AllAppsList>
+        <AllowedApps>
+          <App DesktopAppPath="C:\Program Files\SharedPc\Kiosk\SharedPc.Kiosk.exe" rs5:AutoLaunch="true" />
+          <App DesktopAppPath="C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE" />
+          <App DesktopAppPath="C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE" />
+          <App DesktopAppPath="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+          <App DesktopAppPath="C:\Program Files (x86)\Microsoft\Edge\Application\msedge_proxy.exe" />
+          <App AppUserModelId="Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe!App" />
+        </AllowedApps>
+      </AllAppsList>
+      <rs5:FileExplorerNamespaceRestrictions>
+        <rs5:AllowedNamespace Name="Downloads" />
+      </rs5:FileExplorerNamespaceRestrictions>
+      <v5:StartPins><![CDATA[{"pinnedList":[{"desktopAppLink":"%ALLUSERSPROFILE%\\Microsoft\\Windows\\Start Menu\\Programs\\Shared PC Kiosk.lnk"}]}]]></v5:StartPins>
+      <Taskbar ShowTaskbar="false" />
+    </Profile>
+  </Profiles>
+  <Configs>
+    <Config>
+      <Account>SharedKiosk</Account>
+      <DefaultProfile Id="{B7E2D914-5C38-4A61-9F0D-2E8A4C6B1D73}" />
+    </Config>
+  </Configs>
+</AssignedAccessConfiguration>

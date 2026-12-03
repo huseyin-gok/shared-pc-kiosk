@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+publish/
+**/publish/
+**/bin/
+**/obj/
+.DS_Store
+Thumbs.db
+*.pfx
+*.snk
+config.json
+!config/config.example.json
